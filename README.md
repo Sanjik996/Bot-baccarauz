@@ -12,7 +12,7 @@ python bot.py
 2. Подключите репозиторий на https://railway.app
 3. В Settings → Variables создайте:
 ```
-TELEGRAM_TOKEN = ваш_токен
+TELEGRAM_TOKEN = 8345798440:AAFAztiyaqCaytd6858wTmLjGHlVaxqmpFI
 ```
 4. В Start Command укажите:
 ```
